@@ -1,0 +1,9 @@
+lead_id,company,title,industry,region,lead_source,visits,time_on_site,pages_per_visit,content_downloads,converted
+L001,Quantum Solutions,VP of Engineering,SaaS,North America,LinkedIn,25,850,5.5,3,True
+L002,Apex Innovations,Marketing Manager,Retail,Europe,Organic Search,3,45,1.2,0,False
+L003,Data Weavers,Data Scientist,FinTech,North America,Referral,15,620,4.1,2,False
+L004,Health Stream,IT Director,Healthcare,North America,Organic Search,12,310,2.5,1,True
+L005,NextGen Robotics,Lead Engineer,Manufacturing,Asia,LinkedIn,8,250,3.0,0,False
+L006,FinCore Analytics,Product Manager,FinTech,Europe,Referral,30,950,6.2,4,True
+L007,BioSynth Labs,Research Lead,Healthcare,North America,Organic Search,5,120,1.8,0,False
+L008,SaaSify Ltd,CTO,SaaS,Europe,LinkedIn,18,710,5.0,2,False

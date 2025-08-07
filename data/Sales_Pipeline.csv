@@ -1,0 +1,6 @@
+opportunity_id,lead_id,deal_stage,close_value,company,close_date,engage_date
+OPP-01,L001,Won,120000,Quantum Solutions,2025-08-05,2025-07-15
+OPP-02,L003,Negotiation,85000,Data Weavers,,2025-07-17
+OPP-03,L004,Lost,60000,Health Stream,2025-07-30,2025-07-18
+OPP-04,L006,Won,250000,FinCore Analytics,2025-08-01,2025-07-20
+OPP-05,L008,Qualification,95000,SaaSify Ltd,,2025-07-22

@@ -1,0 +1,10 @@
+email_id,lead_id,sent_time,replied_time,subject,email_type,stage,opened,replied,response_status,click_count,sentiment,engagement_score,confidence_tag
+E101,L001,2025-07-15T09:30:00Z,2025-07-15T11:00:00Z,Following up on your interest,initial,discovery,True,True,replied,2,positive,0.9,high
+E102,L001,2025-07-18T10:00:00Z,2025-07-18T14:30:00Z,Re: Following up,followup_1,demo,True,True,replied,1,positive,0.95,high
+E103,L002,2025-07-16T14:00:00Z,,Checking in,initial,outreach,False,False,ignored,0,neutral,0.1,low
+E104,L003,2025-07-17T11:00:00Z,,Data Weavers x Our Solution,initial,discovery,True,False,opened,1,neutral,0.6,medium
+E105,L003,2025-07-21T11:00:00Z,,Quick Question,followup_1,outreach,True,False,opened,0,neutral,0.65,medium
+E106,L004,2025-07-18T15:00:00Z,2025-07-19T09:00:00Z,Your inquiry about Healthcare IT,initial,discovery,True,True,replied,1,positive,0.8,high
+E107,L005,2025-07-19T09:00:00Z,,Robotics and AI,initial,outreach,False,False,ignored,0,neutral,0.2,low
+E108,L006,2025-07-20T10:30:00Z,2025-07-20T12:00:00Z,FinCore Analytics - Demo,initial,demo,True,True,replied,3,positive,0.98,high
+E109,L008,2025-07-22T16:00:00Z,,AI for SaaS platforms,initial,discovery,True,False,opened,1,neutral,0.7,medium

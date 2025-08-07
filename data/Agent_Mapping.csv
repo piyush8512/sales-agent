@@ -1,0 +1,7 @@
+source_agent,output_key,condition,value,next_agent,description
+START,lead,default,,LeadResearchAgent,"Every new lead begins with the Research Agent."
+LeadResearchAgent,status,equals,completed,IntentQualifierAgent,"After research is done, always qualify the intent."
+IntentQualifierAgent,intent_score,>,60,FollowUpTimingAgent,"If intent score is high, figure out when to email."
+IntentQualifierAgent,intent_score,<=,60,END_PIPELINE,"If intent score is low, stop the process."
+FollowUpTimingAgent,status,equals,completed,EmailStrategyAgent,"After timing is decided, craft the email."
+EmailStrategyAgent,status,equals,completed,END_PIPELINE,"After the email is crafted, the main flow is complete."

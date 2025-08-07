@@ -1,0 +1,6 @@
+event_id,lead_id,event_type,event_date,notes
+CRM-201,L001,call,2025-07-16T14:00:00Z,"Great discovery call. Lead is highly interested in feature X and Y. Scheduled demo."
+CRM-202,L001,meeting,2025-07-18T10:00:00Z,"Demo was successful. Sent over proposal and pricing details."
+CRM-203,L003,call,2025-07-22T16:00:00Z,"Follow-up call. Lead is evaluating options, budget is a concern. Sent case study."
+CRM-204,L004,call,2025-07-20T10:00:00Z,"Initial call went well, but they have an existing vendor relationship that is strong."
+CRM-205,L006,meeting,2025-07-21T11:00:00Z,"Demo with the whole engineering team. They are ready to move forward."
